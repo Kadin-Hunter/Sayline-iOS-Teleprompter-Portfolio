@@ -1,5 +1,9 @@
 # Sayline
 
+<p align="center">
+  <img src="assets/sayline-icon.png" alt="Sayline app icon" width="240">
+</p>
+
 > Record naturally. Stay on script.
 
 Sayline is a native iOS teleprompter and camera app concept for creators who want to record video while reading a scrolling script close to the lens.
