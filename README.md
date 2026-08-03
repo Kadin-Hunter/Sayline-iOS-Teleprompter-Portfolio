@@ -24,6 +24,8 @@ The product is local-first by design. Its core recording and prompting workflow 
 - Front/back camera switching and rotation-aware capture
 - Container-first recording with recovery for interrupted takes before saving to Photos
 - Thermal-status guidance during recording
+- Loop Mode for short-form video: a visible in-recording indicator, a two-second HOLD anchor after the script ends, and an on-device video and audio crossfade into the opening for replay-ready exports
+- A repeating export preview so creators can inspect the loop seam before sharing
 
 ## Product principles
 
